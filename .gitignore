@@ -1,0 +1,25 @@
+# API Keys & Secrets
+.env
+*.env
+api_key*
+*.key
+*.secret
+
+# Coolapk login cookies
+.coolapk_cookie*
+coolapk_cookie*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.bak
